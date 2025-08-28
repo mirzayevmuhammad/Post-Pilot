@@ -1,0 +1,31 @@
+.shadow {
+  box-shadow: 4px 6px 3px 1px rgba(46, 47, 53, 1);
+}
+
+.btn {
+  border-radius: 12px;
+  border: 2px solid #2e2f35;
+  color: #2e2f35;
+  font-size: 15px;
+  font-weight: lighter;
+  color: white;
+  cursor: pointer;
+}
+
+.btn.small {
+  padding: 11px 19px;
+  color: #2e2f35;
+}
+
+.btn.medium {
+  padding: 13px 21px;
+  color: #fff;
+}
+
+.btn.long {
+  padding: 70px 13px 13px 13px;
+}
+
+.shadow1 {
+  box-shadow: 0px 2px 3px -1px #000000c2;
+}

@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+.font {
+  font-family: "Covered By Your Grace", cursive;
+  color: #009387;
+  
+}
+
+.font1 {
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+}
